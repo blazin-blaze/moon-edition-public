@@ -1,8 +1,11 @@
 # Moon Edition
-Current Consoles Supported
+Current Platforms Supported
 - Xbox 360
+- PC*
 
 Based on Cafeberry
+
+*PC is based on smartcmd/MinecraftConsoles fork. It is not currently being actively updated and is an old version of Moon Edition. There are no current plans to update it to the latest version.
 
 # Disclaimer
 This repo contains only files and changes related to Moon Edition - none of the original source code is included in this repo.
