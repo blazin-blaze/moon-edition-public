@@ -1,6 +1,6 @@
 # Moon Edition implementation
 
-> **Review before publishing.** A comparison cannot verify authorship. Some changes have only line references when review is needed.
+> Vanilla code/files are not included. Only code from Moon Edition itself is shown.
 
 323 changed files · 1355 edits · 609 snippets included · 699 snippets withheld
 
