@@ -5,7 +5,7 @@ Current Consoles Supported
 Based on Cafeberry
 
 # Disclaimer
-This repo contains only files and changes related to Moon Edition - none of the original source code is in this repo.
+This repo contains only files and changes related to Moon Edition - none of the original source code is included in this repo.
 
 If you want to see changes made to vanilla files, check **implementation.md** - no full vanilla files are included.
 
